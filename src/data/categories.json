@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cat001",
+    "name": "Action & Adventure",
+    "slug": "action",
+    "contentIds": ["c001", "c003", "c009", "c011", "c014"]
+  },
+  {
+    "id": "cat002",
+    "name": "Drama",
+    "slug": "drama",
+    "contentIds": ["c004", "c006", "c008", "c010", "c015"]
+  },
+  {
+    "id": "cat003",
+    "name": "Sci-Fi",
+    "slug": "scifi",
+    "contentIds": ["c001", "c003", "c005", "c010", "c012"]
+  },
+  {
+    "id": "cat004",
+    "name": "Comedy",
+    "slug": "comedy",
+    "contentIds": ["c007", "c013"]
+  },
+  {
+    "id": "cat005",
+    "name": "Documentary",
+    "slug": "documentary",
+    "contentIds": ["c011", "c015"]
+  }
+]

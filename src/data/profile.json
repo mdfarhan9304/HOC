@@ -1,0 +1,47 @@
+{
+  "id": "p001",
+  "name": "Farhan M.",
+  "email": "farhan@example.com",
+  "avatarUrl": "https://picsum.photos/seed/profile/200/200",
+  "plan": "Premium",
+  "memberSince": "March 2022",
+  "preferences": [
+    {
+      "key": "darkMode",
+      "label": "Dark Mode",
+      "value": true,
+      "type": "toggle"
+    },
+    {
+      "key": "autoplay",
+      "label": "Autoplay Next Episode",
+      "value": true,
+      "type": "toggle"
+    },
+    {
+      "key": "quality",
+      "label": "Video Quality",
+      "value": "Auto (4K)",
+      "type": "select"
+    },
+    {
+      "key": "language",
+      "label": "Content Language",
+      "value": "English",
+      "type": "select"
+    },
+    {
+      "key": "notifications",
+      "label": "Push Notifications",
+      "value": true,
+      "type": "toggle"
+    },
+    {
+      "key": "downloads",
+      "label": "Download over Wi-Fi Only",
+      "value": true,
+      "type": "toggle"
+    }
+  ],
+  "myListIds": ["c001", "c002", "c005", "c010", "c012"]
+}
